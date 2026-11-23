@@ -68,6 +68,7 @@
         <button type="button" class="publication-tab active" role="tab" aria-selected="true" aria-controls="publication-list" data-publication-view="selected">Selected</button>
         <button type="button" class="publication-tab" role="tab" aria-selected="false" aria-controls="publication-list" data-publication-view="publications">Publications</button>
     </div>
+    <p class="publication-full-note"><sup>*</sup> Corresponding author</p>
     <p id="publication-full-note" class="publication-full-note">
         See the full list through <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=cgRY63gAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">[Google Scholar]</a>.
     </p>
@@ -79,7 +80,7 @@
         </div>
         <div id="INSPIRE" class="pubtxt">
             <h3 class="pubtitle"> Photonic neuromorphic learning via generalized in situ physical gradient descent </h3>
-            <p class="pubothers"> Tiankuang Zhou, Yun Zhao, Shanglong Li, Guocheng Shao, Ruqi Huang and Lu Fang </p>
+            <p class="pubothers"> Tiankuang Zhou, Yun Zhao, Shanglong Li, Guocheng Shao, Ruqi Huang<sup>*</sup> and Lu Fang<sup>*</sup> </p>
             <p class="pubabstract"><strong>Summary:</strong> INSPIRE trains photonic integrated circuits directly in hardware using physical gradient descent. Synthetic time-reversal holography measures complex optical fields to calculate gradients and update device parameters. The method supports different circuit topologies, with demonstrations of accurate matrix learning, training through scattering media, and single-shot photonic meta-learning that reduces model size and task-specific training time. </p>
             <p class="pubothers"> Nature Computational Science, 2026 &mdash; <a href="https://www.nature.com/natcomputsci/volumes/6/issues/11">Featured on the November 2026 cover</a> </p>
             <div class="pubclick">
@@ -96,7 +97,7 @@
         </div>
         <div id="DeepWonder3D" class="pubtxt">
             <h3 class="pubtitle"> Rapid robust high-fidelity 3D neuronal extraction from multiview calcium imaging datasets </h3>
-            <p class="pubothers"> Yujia Chen, Guoxun Zhang, Mingrui Wang, Yuanlong Zhang, Jingyu Xie, Zhifeng Zhao, Ruqi Huang, Jiamin Wu and Qionghai Dai </p>
+            <p class="pubothers"> Yujia Chen, Guoxun Zhang, Mingrui Wang, Yuanlong Zhang, Jingyu Xie, Zhifeng Zhao, Ruqi Huang<sup>*</sup>, Jiamin Wu<sup>*</sup> and Qionghai Dai<sup>*</sup> </p>
             <p class="pubabstract"><strong>Abstract:</strong> Recent developments in imaging facilitate large-scale three-dimensional (3D) neuronal recording. While the resulting large datasets shed light on population-level neural coding, extracting neuronal calcium dynamics from 3D volumes remains more challenging than from two-dimensional images due to noise and scattering. Here we present DeepWonder3D, a general end-to-end pipeline for rapid and robust 3D neuronal extraction with high fidelity. Instead of processing voxel by voxel, DeepWonder3D works on the multiview projections of 3D imaging data obtained either digitally or optically through specific point spread functions and is therefore applicable to diverse techniques, including point-scanning microscopy, light-field microscopy and two-photon synthetic aperture microscopy. Integrating denoising, resolution registration, background removal, neuronal extraction and multiview fusion into a unified pipeline tailored for large-scale high-resolution datasets contaminated by noise and scattering, DeepWonder3D outperforms state-of-the-art methods in 3D localization accuracy with a tenfold reduction in computational costs, validated by numerical simulations and a hybrid two-photon/light-field imaging system. With the RUSH3D mesoscope, DeepWonder3D achieves high-fidelity 3D calcium extraction of tens of thousands of neurons across the mouse cortex within hours. </p>
             <p class="pubothers"> Nature Methods, 2026 </p>
             <div class="pubclick">
@@ -114,7 +115,7 @@
         </div>
         <div id="NFR" class="pubtxt">
             <h3 class="pubtitle"> NFR: Neural Feature-Guided Non-Rigid Shape Registration </h3>
-            <p class="pubothers"> Zhangquan Chen, Puhua Jiang, Mingze Sun and Ruqi Huang </p>
+            <p class="pubothers"> Zhangquan Chen, Puhua Jiang, Mingze Sun and Ruqi Huang<sup>*</sup> </p>
             <p class="pubabstract"><strong>Abstract:</strong> In this paper, we propose a novel learning-based framework for 3D shape registration, which overcomes the challenges of significant non-rigid deformation and partiality undergoing among input shapes, and, remarkably, requires no correspondence annotation during training. Our key insight is to incorporate neural features learned by deep learning-based shape matching networks into an iterative, geometric shape registration pipeline. The advantage of our approach is two-fold: on one hand, neural features provide more accurate and semantically meaningful correspondence estimation than spatial features (e.g., coordinates), which is critical in the presence of large non-rigid deformations; on the other hand, the correspondences are dynamically updated according to the intermediate registrations and filtered by consistency prior, which prominently robustify the overall pipeline. Empirical results show that, with as few as dozens of training shapes of limited variability, our pipeline achieves state-of-the-art results on several benchmarks of non-rigid point cloud matching and partial shape matching across varying settings, but also delivers high-quality correspondences between unseen challenging shape pairs that undergo both significant extrinsic and intrinsic deformations, in which case neither traditional registration methods nor intrinsic methods work. Our code is available at https://github.com/rqhuang88/NFR. </p>
             <p class="pubothers"> Computer Graphics Forum, 2026 </p>
             <div class="pubclick">
@@ -132,7 +133,7 @@
         </div>
         <div id="UniGarment" class="pubtxt">
             <h3 class="pubtitle"> UniGarment: Topology-Guided Texture Normalization for Simulation-Ready Garment Digitization </h3>
-            <p class="pubothers"> Junhao Chen, Jing Kong, Mingjin Chen, Boran Zhang, Saining Zhang, Hao Zhao, Ruqi Huang, Fei Ma and Qi Tian </p>
+            <p class="pubothers"> Junhao Chen, Jing Kong, Mingjin Chen, Boran Zhang, Saining Zhang, Hao Zhao, Ruqi Huang<sup>*</sup>, Fei Ma<sup>*</sup> and Qi Tian </p>
             <p class="pubabstract"><strong>Abstract:</strong> Recovering a simulation-ready 3D garment asset from a single in-the-wild photograph remains a long-standing challenge. Prior methods address topology estimation and texture normalization in isolation and without closed-loop quality control. We present UniGarment, a closed-loop framework that couples the two stages through vision-language verification: a topology stage predicts a GarmentCode sewing pattern, a critic checks panel-boundary alignment against the photograph, the verified pattern localizes which image regions are fabric, and a final critic judges the draped result and re-triggers whichever stage failed. The recovered sewing pattern is what makes the output editable and re-drapeable rather than a static mesh. We evaluate pattern accuracy against genuine ground truth by rendering GarmentCode specifications through the same cloth simulator used at inference, so every evaluation image carries the exact pattern it was produced from. On this 156-garment benchmark the system reaches Panel IoU 0.357 and Seam Accuracy 0.594, and on in-the-wild photographs all garments drape successfully. Our analysis isolates two concrete bottlenecks. Panel count is recovered exactly for only 17% of garments, and seam accuracy degrades from 0.723 to 0.478 as garment complexity grows. It also shows that closed-loop behaviour is governed less by architecture than by how discriminative the critic's score is, a dependency we make explicit. </p>
             <p class="pubothers"> ACM International Conference on Multimedia (ACM MM), 2026 </p>
             <div class="pubclick">
@@ -150,7 +151,7 @@
         </div>
         <div id="DANTE-W" class="pubtxt">
             <h3 class="pubtitle"> DANTE-W: Diffuse Albedo Neural Texturing in the Wild </h3>
-            <p class="pubothers"> Guangyu Wang, Tianheng Lu, Ruqi Huang and Lu Fang </p>
+            <p class="pubothers"> Guangyu Wang, Tianheng Lu, Ruqi Huang<sup>*</sup> and Lu Fang<sup>*</sup> </p>
             <p class="pubabstract"><strong>Abstract:</strong> Classical mesh texturing techniques blend captured multiview images directly, which inevitably suffer from baked-in shading and
                 casted shadows that compromise visual fidelity during relighting. To circumvent this issue, we present a neural texturing framework, namely
                 Dante-w, to enable high-fidelity diffuse albedo texture recovery from
@@ -178,7 +179,7 @@
         </div>
         <div id="OVOW" class="pubtxt">
             <h3 class="pubtitle"> One Video, One World: Turning Monocular Video into Physical 4D Scenes </h3>
-            <p class="pubothers"> Junhao Chen, Boran Zhang, Mingjin Chen, Henghaofan Zhang, Saining Zhang, Congcong Zhu, Hao Zhao, Ruqi Huang, Zhihao Li and Yufei Wang </p>
+            <p class="pubothers"> Junhao Chen, Boran Zhang, Mingjin Chen, Henghaofan Zhang, Saining Zhang, Congcong Zhu, Hao Zhao, Ruqi Huang<sup>*</sup>, Zhihao Li and Yufei Wang<sup>*</sup> </p>
             <p class="pubabstract"><strong>Abstract:</strong> We introduce OVOW, the first training-free system that
                 reconstructs instance-level, simulation-ready 4D mesh scenes from a single
                 monocular video. Recent 4D reconstruction achieves impressive rendering
@@ -216,7 +217,7 @@
         </div>
         <div id="InceptionGS" class="pubtxt">
             <h3 class="pubtitle"> InceptionGS: Generative Bootstrapping for Large-Scale Gaussian Splatting under Unstructured View Sampling </h3>
-            <p class="pubothers"> Tianheng Lu, Guangyu Wang, Ruqi Huang and Lu Fang </p>
+            <p class="pubothers"> Tianheng Lu, Guangyu Wang, Ruqi Huang<sup>*</sup> and Lu Fang<sup>*</sup> </p>
             <p class="pubabstract"><strong>Abstract:</strong> Achieving truly immersive large-scale scene digitization necessitates consistent and visually pleasing rendering across all possible
                 viewing perspectives. However, collecting multi-view images covering every fine detail of a large-scale scene is prohibitive due to scene complexity,
                 capture cost, negligence, or accessibility constraints. As a result, the sampled views tend to be highly unstructured – the majority of the scene
@@ -242,7 +243,7 @@
         </div>
         <div id="DEFAR" class="pubtxt">
             <h3 class="pubtitle"> Exposure Bias Can Alleviate Itself via Directional and Frequency Rectification in Flow Matching </h3>
-            <p class="pubothers"> Guanbo Huang, Jingjia Mao, Fanding Huang, Fengkai Liu, Xiangyang Luo, Yaoyuan Liang, Jiasheng Lu, Xiaoe Wang, Pei Liu, Ruiliu Fu, Ruqi Huang and Shao-Lun Huang </p>
+            <p class="pubothers"> Guanbo Huang, Jingjia Mao, Fanding Huang, Fengkai Liu, Xiangyang Luo, Yaoyuan Liang, Jiasheng Lu, Xiaoe Wang, Pei Liu, Ruiliu Fu<sup>*</sup>, Ruqi Huang<sup>*</sup> and Shao-Lun Huang<sup>*</sup> </p>
             <p class="pubabstract"><strong>Abstract:</strong> Flow Matching (FM) has achieved remarkable generative
                 performance, yet it suffers from exposure bias due to discrepancies between training and inference. Existing mitigation strategies typically
                 rely on static constraints or external heuristics. In this work, we propose that exposure bias itself inherently contains dynamic signals that
@@ -274,7 +275,7 @@
         </div>
         <div id="GS-Playground" class="pubtxt">
             <h3 class="pubtitle"> GS-Playground: A High-Throughput Photorealistic Simulator for Vision-Informed Robot Learning </h3>
-            <p class="pubothers"> Yufei Jia, Heng Zhang, Ziheng Zhang, Junzhe Wu, Mingrui Yu, Zifan Wang, Dixuan Jiang, Zheng Li, Chenyu Cao, Zhuoyuan Yu, Xun Yang, Haizhou Ge, Yuchi Zhang, Jiayuan Zhang, Zhenbiao Huang, Tianle Liu, Shenyu Chen, Jiacheng Wang, Bin Xie, Xuran Yao, Xiwa Deng, Guangyu Wang, Jinzhi Zhang, Lei Hao, Zhixing Chen, Yuxiang Chen, Anqi Wang, Hongyun Tian, Yiyi Yan, Zhanxiang Cao, Yizhou Jiang, Hanyang Shao, Yue Li, Lu Shi, Wei Sui, Hanqing Cui, Yusen Qin, Ruqi Huang, Bokui Chen, Lei Han, Tiancai Wang, Guyue Zhou </p>
+            <p class="pubothers"> Yufei Jia<sup>*</sup>, Heng Zhang, Ziheng Zhang, Junzhe Wu, Mingrui Yu, Zifan Wang, Dixuan Jiang, Zheng Li, Chenyu Cao, Zhuoyuan Yu, Xun Yang, Haizhou Ge, Yuchi Zhang, Jiayuan Zhang, Zhenbiao Huang, Tianle Liu, Shenyu Chen, Jiacheng Wang, Bin Xie, Xuran Yao, Xiwa Deng, Guangyu Wang, Jinzhi Zhang, Lei Hao, Zhixing Chen, Yuxiang Chen, Anqi Wang, Hongyun Tian, Yiyi Yan, Zhanxiang Cao, Yizhou Jiang, Hanyang Shao, Yue Li, Lu Shi, Wei Sui, Hanqing Cui, Yusen Qin, Ruqi Huang, Bokui Chen, Lei Han, Tiancai Wang, Guyue Zhou </p>
             <p class="pubabstract"><strong>Abstract:</strong> Embodied AI research is undergoing a shift toward vision-centric perceptual paradigms. While massively parallel
                 simulators have catalyzed breakthroughs in proprioception-based
                 locomotion, their potential remains largely untapped for visioninformed tasks due to the prohibitive computational overhead of
@@ -310,7 +311,7 @@
         </div>
         <div id="OmniVideo-R1" class="pubtxt">
             <h3 class="pubtitle">OmniVideo-R1: Reinforcing Audio-visual Reasoning with Query Intention and Modality Attention</h3>
-            <p class="pubothers">Zhangquan Chen, Jiale Tao, Ruihuang Li, Yihao Hu, Ruitao Chen, Zhantao Yang, Xinlei Yu, Haodong Jing, Manyuan Zhang, Shuai Shao, Biao Wang, Qinglin Lu, Ruqi Huang </p>
+            <p class="pubothers">Zhangquan Chen, Jiale Tao<sup>*</sup>, Ruihuang Li, Yihao Hu, Ruitao Chen, Zhantao Yang, Xinlei Yu, Haodong Jing, Manyuan Zhang, Shuai Shao, Biao Wang, Qinglin Lu, Ruqi Huang<sup>*</sup> </p>
             <p class="pubabstract"><strong>Abstract:</strong> While humans perceive the world through diverse
                 modalities that operate synergistically to support
                 a holistic understanding of their surroundings,
@@ -338,7 +339,7 @@
         </div>
         <div id="skeleton" class="pubtxt">
             <h3 class="pubtitle"> Animator-Centric Skeleton Generation on Objects with Fine-Grained Details </h3>
-            <p class="pubothers"> Mingze Sun, Cheng Zeng, Jiansong Pei, Junhao Chen, Chaoyue Song, Shaohui Wang, Tianyuan Chang, Bin Huang, Zijiao Zeng, Ruqi Huang </p>
+            <p class="pubothers"> Mingze Sun, Cheng Zeng, Jiansong Pei, Junhao Chen, Chaoyue Song, Shaohui Wang, Tianyuan Chang, Bin Huang, Zijiao Zeng<sup>*</sup>, Ruqi Huang<sup>*</sup> </p>
             <p class="pubabstract"><strong>Abstract:</strong> Skeleton generation is essential for animating 3D assets,
                 but current deep learning methods remain limited: they
                 cannot handle the growing structural complexity of modern models and offer minimal controllability, creating a
@@ -363,7 +364,7 @@
         </div>
         <div id="think3d" class="pubtxt">
             <h3 class="pubtitle">Think with 3D: Geometric Imagination Grounded Spatial Reasoning from Limited Views</h3>
-            <p class="pubothers">Zhangquan Chen, Manyuan Zhang, Xinlei Yu, Xufang Luo, Mingze Sun, Zihao Pan, Xiang An, Yan Feng, Peng Pei, Xunliang Cai, Ruqi Huang </p>
+            <p class="pubothers">Zhangquan Chen, Manyuan Zhang<sup>*</sup>, Xinlei Yu, Xufang Luo, Mingze Sun, Zihao Pan, Xiang An, Yan Feng, Peng Pei, Xunliang Cai, Ruqi Huang<sup>*</sup> </p>
             <p class="pubabstract"><strong>Abstract:</strong> Though recent advances in vision–language models (VLMs)
                 have achieved remarkable progress across a wide range of
                 multimodal tasks, understanding 3D spatial relationships
@@ -391,7 +392,7 @@
         </div>
         <div id="lottiegpt" class="pubtxt">
             <h3 class="pubtitle">LottieGPT: Tokenizing Vector Animation for Autoregressive Generation</h3>
-            <p class="pubothers">Junhao Chen, Kejun Gao, Yuehan Cui, Mingze Sun, Mingjin Chen, Shaohui Wang, Xiaoxiao Long, Fei Ma, Qi Tian, Hao Zhao, Ruqi Huang</p>
+            <p class="pubothers">Junhao Chen, Kejun Gao, Yuehan Cui, Mingze Sun, Mingjin Chen, Shaohui Wang, Xiaoxiao Long, Fei Ma, Qi Tian, Hao Zhao<sup>*</sup>, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Despite rapid progress in video generation, existing
                 models are incapable of producing vector animation, a
                 dominant and highly expressive form of multimedia on the
@@ -427,7 +428,7 @@
         </div>
         <div id="dancetog" class="pubtxt">
             <h3 class="pubtitle">Dance Together: Generating Interactive Multi-Person Video without Identity Drifting</h3>
-            <p class="pubothers">Junhao Chen, Mingjin Chen, Jianjin Xu, Xiang Li, Junting Dong, Mingze Sun, Puhua Jiang, Hongxiang Li, Yuhang Yang, Hao Zhao, Xiaoxiao Long, Ruqi Huang </p>
+            <p class="pubothers">Junhao Chen, Mingjin Chen, Jianjin Xu, Xiang Li, Junting Dong<sup>*</sup>, Mingze Sun, Puhua Jiang, Hongxiang Li, Yuhang Yang, Hao Zhao<sup>*</sup>, Xiaoxiao Long, Ruqi Huang<sup>*</sup> </p>
             <p class="pubabstract"><strong>Abstract:</strong> Controllable video generation (CVG) has advanced rapidly, yet current systems falter when more than one actor must move, interact, and exchange positions under noisy control signals. We address this gap with DanceTogether, the first end-to-end diffusion framework that turns a single reference image plus independent pose–mask streams into long, photorealistic videos while strictly preserving every identity.</p>
             <p class="pubothers"> Proc. International Conference on Learning Representations(ICLR), 2026 </p>
             <div class="pubclick">
@@ -444,7 +445,7 @@
         </div>
         <div id="SSM" class="pubtxt">
             <h3 class="pubtitle">Seeing Space and Motion: Enhancing Latent Actions with Geometric and Dynamic Awareness for Vision-Language-Action Models</h3>
-            <p class="pubothers">Zhejia Cai, Yandan Yang, Xinyuan Chang, Shiyi Liang, Ronghan Chen, Feng Xiong, Mu Xu, Ruqi Huang</p>
+            <p class="pubothers">Zhejia Cai, Yandan Yang, Xinyuan Chang, Shiyi Liang, Ronghan Chen, Feng Xiong, Mu Xu, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Latent Action Models (LAMs) enable VisionLanguage-Action (VLA) systems to learn semantic action
                     representations from large-scale unannotated data. Yet, we
                     identify two bottlenecks of LAMs: 1) the commonly adopted
@@ -474,7 +475,7 @@
         </div>
         <div id="SIFThinker" class="pubtxt">
             <h3 class="pubtitle">SIFThinker: Spatially-Aware Image Focus for Visual Reasoning</h3>
-            <p class="pubothers">Zhangquan Chen, Ruihui Zhao, Chuwei Luo, Mingze Sun, Xinlei Yu, Yangyang Kang, Ruqi Huang</p>
+            <p class="pubothers">Zhangquan Chen, Ruihui Zhao, Chuwei Luo, Mingze Sun, Xinlei Yu, Yangyang Kang<sup>*</sup>, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Current multimodal large language models (MLLMs) still face significant challenges in complex visual tasks (e.g., spatial understanding, fine-grained perception). Prior methods have tried to incorporate visual reasoning, however, they fail to leverage attention correction with spatial cues to iteratively refine their focus on prompt-relevant regions. In this paper, we introduce SIFThinker, a spatially-aware "think-with-images" framework that mimics human visual perception. Specifically, SIFThinker enables attention correcting and image region focusing by interleaving depth-enhanced bounding boxes and natural language. Our contributions are twofold: First, we introduce a reverse-expansion-forward-inference strategy that facilitates the generation of interleaved image-text chains of thought for process-level supervision, which in turn leads to the construction of the SIF-50K dataset. Besides, we propose GRPO-SIF, a reinforced training paradigm that integrates depth-informed visual grounding into a unified reasoning pipeline, teaching the model to dynamically correct and focus on prompt-relevant regions. Extensive experiments demonstrate that SIFThinker outperforms state-of-the-art methods in spatial understanding and fine-grained visual perception, while maintaining strong general capabilities, highlighting the effectiveness of our method.</p>
             <p class="pubothers"> Association for the Advancement of Artificial Intelligence (AAAI), 2026</p>
             <div class="pubclick">
@@ -492,7 +493,7 @@
         </div>
         <div id="GaussianMesh" class="pubtxt">
             <h3 class="pubtitle">Improving Multi-View Reconstruction via Texture-Guided Gaussian-Mesh Joint Optimization</h3>
-            <p class="pubothers">Zhejia Cai, Puhua Jiang, Shiwei Mao, Hongkun Cao, Ruqi Huang</p>
+            <p class="pubothers">Zhejia Cai, Puhua Jiang, Shiwei Mao, Hongkun Cao<sup>*</sup>, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Reconstructing real-world objects from multi-view images is essential for applications in 3D editing, AR/VR, and digital content creation. Existing methods typically prioritize either geometric accuracy (Multi-View Stereo) or photorealistic rendering (Novel View Synthesis), often decoupling geometry and appearance optimization, which hinders downstream editing tasks. This paper advocates an unified treatment on geometry and appearance optimization for seamless Gaussian-mesh joint optimization. More specifically, we propose a novel framework that simultaneously optimizes mesh geometry (vertex positions and faces) and vertex colors via Gaussian-guided mesh differentiable rendering, leveraging photometric consistency from input images and geometric regularization from normal and depth maps. The obtained high-quality 3D reconstruction can be further exploit in down-stream editing tasks, such as relighting and shape deformation. The code will be publicly available upon acceptance.</p>
             <p class="pubothers">International Conference on 3D Vision (3DV), 2026</p>
             <div class="pubclick">
@@ -510,7 +511,7 @@
         </div>
         <div id="PIN" class="pubtxt">
             <h3 class="pubtitle">A complete photonic integrated neuron for nonlinear all-optical computing</h3>
-            <p class="pubothers">Tao Yan, Yanchen Guo, Tiankuang Zhou, Guocheng Shao, Shanglong Li, Ruqi Huang, Qionghai Dai,  Lu Fang</p>
+            <p class="pubothers">Tao Yan, Yanchen Guo, Tiankuang Zhou, Guocheng Shao, Shanglong Li, Ruqi Huang<sup>*</sup>, Qionghai Dai<sup>*</sup>,  Lu Fang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> The field of photonic neural networks has experienced substantial growth, driven by its potential to enable ultrafast artificial intelligence inference and address the escalating demand for computing speed and energy efficiency. However, realizing nonlinearity-complete all-optical neurons is still challenging, constraining the performance of photonic neural networks. Here we report a complete photonic integrated neuron (PIN) with spatiotemporal feature learning capabilities and reconfigurable structures for nonlinear all-optical computing. By interleaving the spatiotemporal dimension of photons and leveraging the Kerr effect, PIN performs high-order temporal convolution and all-optical nonlinear activation monolithically on a silicon-nitride photonic chip, achieving neuron completeness of weighted interconnects and nonlinearities. We develop the PIN chip system and demonstrate its remarkable performance in high-accuracy image classification and human motion generation. PIN enables ultrafast spatialtemporal processing with a latency as low as 240 ps, paving the way for advancing machine intelligence into the subnanosecond regime.</p>
             <p class="pubothers">Nature Computational Science, 2025</p>
             <div class="pubclick">
@@ -527,7 +528,7 @@
         </div>
         <div id="Combo" class="pubtxt">
             <h3 class="pubtitle"> Combo: Co-speech holistic 3D human motion generation and efficient customizable adaptation in harmony</h3>
-            <p class="pubothers"> Chao Xu, Mingze Sun, Zhi-Qi Cheng, Fei Wang, Yang Liu, Baigui Sun, Ruqi Huang and Alexander Hauptmann</p>
+            <p class="pubothers"> Chao Xu, Mingze Sun, Zhi-Qi Cheng, Fei Wang, Yang Liu, Baigui Sun<sup>*</sup>, Ruqi Huang<sup>*</sup> and Alexander Hauptmann</p>
             <p class="pubabstract"><strong>Abstract:</strong> In this paper, we propose a novel framework, Combo, for harmonious co-speech holistic 3D human motion generation and efficient customizable adaption. In particular, we identify that one fundamental challenge as the multiple-input-multiple-output (MIMO) nature of the generative model of interest. More concretely, on the input end, the model typically consumes both speech signals and character guidance (e.g., identity and emotion), which hinders further adaptation to varying guidance; on the output end, holistic human motions mainly consist of facial expressions and body movements, which are inherently correlated but non-trivial to coordinate in current data-driven generation process. In response to the above challenge, we propose tailored designs to both ends. For the former, we propose to pre-train on data regarding a fixed identity with neutral emotion, and defer the incorporation of customizable conditions (identity and emotion) to fine-tuning stage, which is boosted by our novel X-Adapter for parameter-efficient fine-tuning. For the latter, we propose a simple yet effective transformer design, DU-Trans, which first divides into two branches to learn individual features of face expression and body movements, and then unites those to learn a joint bi-directional distribution and directly predicts combined coefficients. Evaluated on BEAT2 and SHOW datasets, Combo is highly effective in generating high-quality motions but also efficient in transferring identity and emotion. Project website: Combo</p>
             <p class="pubothers">IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2025</p>
             <div class="pubclick">
@@ -544,7 +545,7 @@
         </div>
         <div id="ARMO" class="pubtxt">
             <h3 class="pubtitle">ARMO:Autoregressive Rigging for Multi-Category Objects</h3>
-            <p class="pubothers"> Mingze Sun, Shiwei Mao, Keyi Chen, Yurun Chen, Shunlin Lu, Jingbo Wang, Junting Dong and Ruqi Huang</p>
+            <p class="pubothers"> Mingze Sun, Shiwei Mao, Keyi Chen, Yurun Chen, Shunlin Lu, Jingbo Wang, Junting Dong<sup>*</sup> and Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Recent advancements in large-scale generative models have significantly improved the quality and diversity of 3D shape generation. However, most existing methods focus primarily on generating static 3D models, overlooking the potentially dynamic nature of certain shapes, such as humanoids, animals, and insects. To address this gap, we focus on rigging, a fundamental task in animation that establishes skeletal structures and skinning for 3D models. In this paper, we introduce OmniRig, the first large-scale rigging dataset, comprising 79,499 meshes with detailed skeleton and skinning information. Unlike traditional benchmarks that rely on predefined standard poses (e.g., A-pose, T-pose), our dataset embraces diverse shape categories, styles, and poses. Leveraging this rich dataset, we propose ARMO, a novel rigging framework that utilizes an autoregressive model to predict both joint positions and connectivity relationships in a unified manner. By treating the skeletal structure as a complete graph and discretizing it into tokens, we encode the joints using an auto-encoder to obtain a latent embedding and an autoregressive model to predict the tokens. A mesh-conditioned latent diffusion model is used to predict the latent embedding for conditional skeleton generation. Our method addresses the limitations of regression-based approaches, which often suffer from error accumulation and suboptimal connectivity estimation. Through extensive experiments on the OmniRig dataset, our approach achieves state-of-the-art performance in skeleton prediction, demonstrating improved generalization across diverse object categories. The code and dataset will be made public for academic use upon acceptance.</p>
             <p class="pubothers">Proc. International Conference on Computer Vision(ICCV), 2025</p>
             <div class="pubclick">
@@ -559,7 +560,7 @@
         </div>
         <div id="DISCOVERSE" class="pubtxt">
             <h3 class="pubtitle">DISCOVERSE: Efficient Robot Simulation in Complex High-Fidelity Environments</h3>
-            <p class="pubothers">Yufei Jia, Guangyu Wang, Yuhang Dong, Junzhe Wu, Yupei Zeng, Haonan Lin, Zifan Wang, Haizhou Ge, Weibin Gu, Kairui Ding, Zike Yan, Yunjie Cheng, Yue Li, Ziming Wang, Chuxuan Li, Wei Sui, Lu Shi, Guanzhong Tian, Ruqi Huang and Guyue Zhou</p>
+            <p class="pubothers">Yufei Jia, Guangyu Wang, Yuhang Dong, Junzhe Wu, Yupei Zeng, Haonan Lin, Zifan Wang, Haizhou Ge, Weibin Gu, Kairui Ding, Zike Yan, Yunjie Cheng, Yue Li, Ziming Wang, Chuxuan Li, Wei Sui, Lu Shi, Guanzhong Tian, Ruqi Huang<sup>*</sup> and Guyue Zhou<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> We present DISCOVERSE, the first unified, modular, open-source 3DGS-based simulation framework for Real2Sim2Real robot learning. It features a holistic Real2Sim pipeline that synthesizes hyper-realistic geometry and appearance of complex real-world scenarios, paving the way for analyzing and bridging the Sim2Real gap. Powered by Gaussian Splatting and MuJoCo, DISCOVERSE enables massively parallel simulation of multiple sensor modalities and accurate physics, with inclusive supports for existing 3D assets, robot models, and ROS plugins, empowering large-scale robot learning and complex robotic benchmarks. Through extensive experiments on imitation learning, DISCOVERSE demonstrates state-of-the-art zero-shot Sim2Real transfer performance compared to existing simulators. For code and demos: https://airdiscoverse.github.io/.</p>
             <p class="pubothers">Proc. IEEE International Conference on Intelligent Robots and Systems (IROS), 2025</p>
             <div class="pubclick">
@@ -576,7 +577,7 @@
         </div>
         <div id="VIPTour" class="pubtxt">
             <h3 class="pubtitle">AI system facilitates people with blindness and low vision in interpreting and experiencing unfamiliar environments</h3>
-            <p class="pubothers">Haozhe Lin, Jiangtao Gong, Yu Wang, Jinsong Zhang, Bing Bai, Yan Zhang, Luyao Wang, Chenyu Wei, Yancheng Cao, Kun Li, Ruqi Huang and Guyue Zhou</p>
+            <p class="pubothers">Haozhe Lin, Jiangtao Gong, Yu Wang, Jinsong Zhang, Bing Bai, Yan Zhang, Luyao Wang, Chenyu Wei, Yancheng Cao, Kun Li, Ruqi Huang<sup>*</sup> and Guyue Zhou<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Engaging with nature significantly enhances well-being, yet millions of individuals with blindness and low vision (BLV) are often excluded from these benefits due to constrained environmental perception. Here, we introduce VIPTour, an AI-driven system powered by the FocusFormer algorithm, which transforms complex scenes into structured, personalized graphs using tailored attention mechanisms and a BLV-in-the-Loop Adapter. Through intuitive, user-centered interaction, VIPTour facilitates active exploration and in-depth comprehension during dynamic sightseeing, while enabling accurate, long-lasting recollection and effective communication among BLV individuals post-journey. Extensive experiments demonstrate that VIPTour significantly enhances positive emotions and memory retention, with a 67.9% increase in positive emotional response, a 94.7% rise in arousal, a 772.73% improvement in cognitive mapping accuracy, and a 200% enhancement in long-term memory accuracy. These results underscore VIPTour’s ability to deliver an unparalleled, enjoyable, and memorable experience, promising profound benefits for the BLV community.</p>
             <p class="pubothers">npj Artificial Intelligence, 2025</p>
             <div class="pubclick">
@@ -591,7 +592,7 @@
         </div>
         <div id="Adaptive" class="pubtxt">
             <h3 class="pubtitle">Adaptive high-resolution mapping of air pollution with a novel implicit 3D representation approach</h3>
-            <p class="pubothers">Ting Zhang, Bo Zheng, Ruqi Huang</p>
+            <p class="pubothers">Ting Zhang, Bo Zheng<sup>*</sup>, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Mapping air pollution at high spatial resolution is essential for understanding, managing, and mitigating the adverse impacts of air pollution. Current air pollution monitoring approaches suffer from limited spatial coverage and resolution. Artificial intelligence holds great promise for tackling these challenges, yet its application in air pollution monitoring remains nascent, facing limited transferability regarding low-quality labeled and non-uniform spread data. Here, we introduce Height-Field Signed Distance Function (HF-SDF), an innovative 3D implicit representation, to reconstruct air pollution concentration maps from coarse, incomplete data, which achieves both extensive spatial coverage and fine-scale results with powerful transferability. HF-SDF learns a continuous and transferable mapping model that integrates an auto-decoder network with a geometric constraint, offering flexible resolution. The evaluation uses reanalysis data and satellite observations, reaching accuracy rates of 96% and 91%, respectively. HF-SDF reveals immense promise in advancing air pollution monitoring by offering insights into the spatial heterogeneity of pollution distributions.</p>
             <p class="pubothers">npj Climate and Atmospheric Science, 2025</p>
             <div class="pubclick">
@@ -606,7 +607,7 @@
         </div>
         <div id="DRiVE" class="pubtxt">
             <h3 class="pubtitle">DRiVE: Diffusion-based Rigging Empowers Generation of Versatile and Expressive Characters</h3>
-            <p class="pubothers">Mingze Sun, Junhao Chen, Junting Dong, Yurun Chen, Xinyu Jiang, Shiwei Mao, Puhua Jiang, Jingbo Wang, Bo Dai, Ruqi Huang</p>
+            <p class="pubothers">Mingze Sun, Junhao Chen, Junting Dong<sup>*</sup>, Yurun Chen, Xinyu Jiang, Shiwei Mao, Puhua Jiang, Jingbo Wang, Bo Dai, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Recent advances in generative models have enabled high-quality 3D character reconstruction from multi-modal. However, animating these generated characters remains a challenging task, especially for complex elements like garments and hair, due to the lack of large-scale datasets and effective rigging methods. To address this gap, we curate AnimeRig, a large-scale dataset with detailed skeleton and skinning annotations. Building upon this, we propose DRiVE, a novel framework for generating and rigging 3D human characters with intricate structures. Unlike existing methods, DRiVE utilizes a 3D Gaussian representation, facilitating efficient animation and high-quality rendering. We further introduce GSDiff, a 3D Gaussian-based diffusion module that predicts joint positions as spatial distributions, overcoming the limitations of regression-based approaches. Extensive experiments demonstrate that DRiVE achieves precise rigging results, enabling realistic dynamics for clothing and hair, and surpassing previous methods in both quality and versatility. The code and dataset will be made public for academic use upon acceptance.</p>
             <p class="pubothers">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2025</p>
             <div class="pubclick">
@@ -622,7 +623,7 @@
         </div>
         <div id="DV-Matcher" class="pubtxt">
             <h3 class="pubtitle">DV-Matcher: Deformation-based Non-Rigid Point Cloud Matching Guided by Pre-trained Visual Features</h3>
-            <p class="pubothers">Zhangquan Chen, Puhua Jiang, Ruqi Huang</p>
+            <p class="pubothers">Zhangquan Chen, Puhua Jiang, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> In this paper, we present DV-Matcher, a novel learning-based framework for estimating dense correspondences between non-rigidly deformable point clouds. Learning directly from unstructured point clouds without meshing or manual labelling, our framework delivers high-quality dense correspondences, which is of significant practical utility in point cloud processing. Our key contributions are two-fold: First, we propose a scheme to inject prior knowledge from pre-trained vision models into geometric feature learning, which effectively complements the local nature of geometric features with global and semantic information; Second, we propose a novel deformation-based module to promote the extrinsic alignment induced by the learned correspondences, which effectively enhances the feature learning. Experimental results show that our method achieves state-of-the-art results in matching non-rigid point clouds in both near-isometric and heterogeneous shape collection as well as more realistic partial and noisy data.</p>
             <p class="pubothers">Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2025</p>
             <div class="pubclick">
@@ -638,7 +639,7 @@
         </div>
         <div id="EMNN" class="pubtxt">
             <h3 class="pubtitle">Reliable, efficient, and scalable photonic inverse design empowered by physics-inspired deep learning</h3>
-            <p class="pubothers">Guocheng Shao, Tiankuang Zhou, Tao Yan, Yanchen Guo, Yun Zhao, Ruqi Huang and Lu Fang</p>
+            <p class="pubothers">Guocheng Shao, Tiankuang Zhou, Tao Yan, Yanchen Guo, Yun Zhao, Ruqi Huang<sup>*</sup> and Lu Fang</p>
             <p class="pubabstract"><strong>Abstract:</strong> On-chip computing metasystems composed of
                 multilayer metamaterials have the potential to become the
                 next-generation computing hardware endowed with lightspeed processing ability and low power consumption but
@@ -673,7 +674,7 @@
         </div>
         <div id="BeyondTalking" class="pubtxt">
             <h3 class="pubtitle">Beyond Talking – Generating Holistic 3D Human Dyadic Motion for Communication</h3>
-            <p class="pubothers">Mingze Sun, Chao Xu, Xinyu Jiang, Yang Liu, Baigui Sun, Ruqi Huang</p>
+            <p class="pubothers">Mingze Sun, Chao Xu, Xinyu Jiang, Yang Liu, Baigui Sun, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> In this paper, we introduce an innovative task focused on human communication, aiming to generate 3D holistic human motions
                 for both speakers and listeners. Central to our approach is the incorporation of factorization to decouple audio features and the
                 combination of textual semantic information, thereby facilitating the creation of more realistic and coordinated movements.
@@ -697,7 +698,7 @@
         </div>
         <div id="SRIF" class="pubtxt">
             <h3 class="pubtitle">SRIF: Semantic Shape Registration Empowered by Diffusion-based Image Morphing and Flow Estimation</h3>
-            <p class="pubothers">Mingze Sun, Chen Guo, Puhua Jiang, Shiwei Mao, Yurun Chen, Ruqi Huang</p>
+            <p class="pubothers">Mingze Sun, Chen Guo, Puhua Jiang, Shiwei Mao, Yurun Chen, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> In this paper, we propose SRIF, a novel Semantic shape Registration framework based on diffusion-based Image morphing and Flow estimation. More
                 concretely, given a pair of extrinsically aligned shapes, we first render them
                 from multi-views, and then utilize an image interpolation framework based
@@ -722,7 +723,7 @@
         </div>
         <div id="EHOF" class="pubtxt">
             <h3 class="pubtitle">Enhancing Human Optical Flow via 3D Spectral Prior</h3>
-            <p class="pubothers">Shiwei Mao, Mingze Sun, Ruqi Huang</p>
+            <p class="pubothers">Shiwei Mao, Mingze Sun, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> In this paper, we consider the problem of human optical flow estimation, which is critical in a series of human-centric computer vision tasks. Recent deep learning-based optical flow models have achieved considerable accuracy and generalization by
                 incorporating various kinds of priors. However, the majority either rely on large-scale 2D annotations or rigid priors, overlooking the 3D non-rigid nature of human articulations. To this end, we advocate enhancing human optical flow estimation via
                 3D spectral prior-aware pretraining, which is based on the well-known functional maps formulation in 3D shape matching. Our
@@ -746,7 +747,7 @@
         </div>
         <div id="Nanowatt" class="pubtxt">
             <h3 class="pubtitle">Nanowatt all-optical 3D perception for mobile robotics</h3>
-            <p class="pubothers">Tao Yan, Tiankuang Zhou, Yanchen Guo, Yun Zhao, Guocheng Shao, Jiamin Wu, Ruqi Huang, Qionghai Dai, Lu Fang</p>
+            <p class="pubothers">Tao Yan, Tiankuang Zhou, Yanchen Guo, Yun Zhao, Guocheng Shao, Jiamin Wu, Ruqi Huang<sup>*</sup>, Qionghai Dai<sup>*</sup>, Lu Fang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Three-dimensional (3D) perception is vital to drive mobile robotics’ progress toward intelligence. However, state-of-the-art 3D perception solutions require complicated postprocessing or point-by-point scanning, suffering computational burden, latency of tens of milliseconds, and additional power consumption. Here, we propose a parallel all-optical computational chipset 3D perception architecture (Aop3D) with nanowatt power and light speed. The 3D perception is executed during the light propagation over the passive chipset, and the captured light intensity distribution provides a direct reflection of the depth map, eliminating the need for extensive postprocessing. The prototype system of Aop3D is tested in various scenarios and deployed to a mobile robot, demonstrating unprecedented performance in distance detection and obstacle avoidance. Moreover, Aop3D works at a frame rate of 600 hertz and a power consumption of 33.3 nanowatts per meta-pixel experimentally. Our work is promising toward next-generation direct 3D perception techniques with light speed and high energy efficiency.</p>
             <p class="pubothers">Science Advances, 2024</p>
             <div class="pubclick">
@@ -761,7 +762,7 @@
         </div>
         <div id="XScale-NVS" class="pubtxt">
             <h3 class="pubtitle">XScale-NVS: Cross-Scale Novel View Synthesis with Hash Featurized Manifold</h3>
-            <p class="pubothers">Guangyu Wang, Jinzhi Zhang, Fan Wang, Ruqi Huang, Lu Fang</p>
+            <p class="pubothers">Guangyu Wang, Jinzhi Zhang, Fan Wang, Ruqi Huang<sup>*</sup>, Lu Fang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> We propose XScale-NVS for high-fidelity cross-scale
                 novel view synthesis of real-world large-scale scenes. Existing
                 representations based on explicit surface suffer from
@@ -794,7 +795,7 @@
         </div>
         <div id="OmniSeg3D" class="pubtxt">
             <h3 class="pubtitle">OmniSeg3D: Omniversal 3D Segmentation via Hierarchical Contrastive Learning</h3>
-            <p class="pubothers">Haiyang Ying, Yixuan Yin, Jinzhi Zhang, Fan Wang, Tao Yu, Ruqi Huang, Lu Fang</p>
+            <p class="pubothers">Haiyang Ying, Yixuan Yin, Jinzhi Zhang, Fan Wang, Tao Yu, Ruqi Huang, Lu Fang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Towards holistic understanding of 3D scenes, a general
                 3D segmentation method is needed that can segment diverse
                 objects without restrictions on object quantity or categories,
@@ -846,7 +847,7 @@
         </div>
         <div id="DFR" class="pubtxt">
             <h3 class="pubtitle">Non-Rigid Shape Registration via Deep Functional Maps Prior</h3>
-            <p class="pubothers">Puhua Jiang, Mingze Sun, Ruqi Huang</p>
+            <p class="pubothers">Puhua Jiang, Mingze Sun, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> In this paper, we propose a learning-based framework for non-rigid shape registration
                 without correspondence supervision. Traditional shape registration techniques
                 typically rely on correspondences induced by extrinsic proximity, therefore can
@@ -901,7 +902,7 @@
         </div>
         <div id="GiganticNVS" class="pubtxt">
             <h3 class="pubtitle">GiganticNVS: Gigapixel Large-scale Neural Rendering with Implicit Meta-deformed Manifold</h3>
-            <p class="pubothers">Guangyu Wang, Jinzhi Zhang, Kai Zhang, Ruqi Huang, Lu Fang</p>
+            <p class="pubothers">Guangyu Wang, Jinzhi Zhang, Kai Zhang, Ruqi Huang, Lu Fang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> The rapid advances of high-performance sensation empowered gigapixel-level imaging/videography for large-scale scenes,
                 yet the abundant details in gigapixel images were rarely valued in 3d reconstruction solutions. Bridging the gap between the sensation
                 capacity and that of reconstruction requires to attack the large-baseline challenge imposed by the large-scale scenes, while utilizing
@@ -929,7 +930,7 @@
         </div>
         <div id="SSCDFMAP" class="pubtxt">
             <h3 class="pubtitle">Spatially and Spectrally Consistent Deep Functional Maps</h3>
-            <p class="pubothers">Mingze Sun, Shiwei Mao, Puhua Jiang, Maks Ovsjanikov, Ruqi Huang</p>
+            <p class="pubothers">Mingze Sun, Shiwei Mao, Puhua Jiang, Maks Ovsjanikov, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Cycle consistency has long been exploited as a powerful
                 prior for jointly optimizing maps within a collection
                 of shapes. In this paper, we investigate its utility in the
@@ -965,7 +966,7 @@
         </div>
         <div id="RealGraph" class="pubtxt">
             <h3 class="pubtitle">RealGraph: A Multiview Dataset for 4D Real-world Context Graph Generation</h3>
-            <p class="pubothers">Haozhe Lin, Zequn Chen, Jinzhi Zhang, Bing Bai, Yu Wang, Ruqi Huang, Lu Fang</p>
+            <p class="pubothers">Haozhe Lin, Zequn Chen, Jinzhi Zhang, Bing Bai, Yu Wang, Ruqi Huang, Lu Fang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Understanding 4D scene context in real world has become
                 urgently critical for deploying sophisticated AI systems.
                 In this paper, we propose a brand new scene understanding
@@ -1002,7 +1003,7 @@
         </div>
         <div id="GIF" class="pubtxt">
             <h3 class="pubtitle">The Group Interaction Field for Learning and Explaining Pedestrian Anticipation</h3>
-            <p class="pubothers">Xueyang Wang, Xuecheng Chen, Puhua Jiang, Haozhe Lin, Xiaoyun Yuan, Mengqi Ji, Yuchen Guo, Ruqi Huang, Lu Fang</p>
+            <p class="pubothers">Xueyang Wang, Xuecheng Chen, Puhua Jiang, Haozhe Lin, Xiaoyun Yuan, Mengqi Ji, Yuchen Guo, Ruqi Huang, Lu Fang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> Anticipating others’ actions is innate and essential in order for humans to navigate and interact well with others in dense crowds. This ability is urgently required for unmanned systems such as service robots and self-driving cars. However, existing solutions struggle to predict pedestrian anticipation accurately, because the influence of group-related social behaviors has not been well considered. While group relationships and group interactions are ubiquitous and significantly influence pedestrian anticipation, their influence is diverse and subtle, making it difficult to explicitly quantify. Here, we propose the group interaction field (GIF), a novel group-aware representation that quantifies pedestrian anticipation into a probability field of pedestrians’ future locations and attention orientations. An end-to-end neural network, GIFNet, is tailored to estimate the GIF from explicit multidimensional observations. GIFNet quantifies the influence of group behaviors by formulating a group interaction graph with propagation and graph attention that is adaptive to the group size and dynamic interaction states. The experimental results show that the GIF effectively represents the change in pedestrians’ anticipation under the prominent impact of group behaviors and accurately predicts pedestrians’ future states. Moreover, the GIF contributes to explaining various predictions of pedestrians’ behavior in different social states. The proposed GIF will eventually be able to allow unmanned systems to work in a human-like manner and comply with social norms, thereby promoting harmonious human–machine relationships.</p>
             <p class="pubothers">Engineering, 2023</p>
             <div class="pubclick">
@@ -1044,7 +1045,7 @@
         </div>
         <div id="NIE" class="pubtxt">
             <h3 class="pubtitle">Neural Intrinsic Embedding for Non-rigid Point Cloud Matching</h3>
-            <p class="pubothers">Puhua Jiang, Mingze Sun, Ruqi Huang</p>
+            <p class="pubothers">Puhua Jiang, Mingze Sun, Ruqi Huang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong> As a primitive 3D data representation, point clouds
                 are prevailing in 3D sensing, yet short of intrinsic structural
                 information of the underlying objects. Such discrepancy
@@ -1076,7 +1077,7 @@
         </div>
         <div id="ElasticMVS" class="pubtxt">
             <h3 class="pubtitle">ElasticMVS: Learning elastic part representation for self-supervised multi-view stereopsis</h3>
-            <p class="pubothers">Jinzhi Zhang, Ruofan Tang, Zheng Cao, Jing Xiao, Ruqi Huang, Lu Fang</p>
+            <p class="pubothers">Jinzhi Zhang, Ruofan Tang, Zheng Cao, Jing Xiao, Ruqi Huang<sup>*</sup>, Lu Fang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong>  Learning
                 dense surface predictions from only a set of images without onerous groundtruth
                 3D training data for supervision. However, existing methods highly rely on
@@ -1111,7 +1112,7 @@
         </div>
         <div id="ParseMVS" class="pubtxt">
             <h3 class="pubtitle">ParseMVS: Learning Primitive-aware Surface Representations for Sparse Multi-view Stereopsis</h3>
-            <p class="pubothers">Haiyang Ying, Jinzhi Zhang, Yuzhe Chen, Zheng Cao, Jing Xiao, Ruqi Huang, Lu Fang</p>
+            <p class="pubothers">Haiyang Ying, Jinzhi Zhang, Yuzhe Chen, Zheng Cao, Jing Xiao, Ruqi Huang<sup>*</sup>, Lu Fang<sup>*</sup></p>
             <p class="pubabstract"><strong>Abstract:</strong>  Multi-view stereopsis (MVS) recovers 3D surfaces by finding dense
                 photo-consistent correspondences from densely sampled images.
                 In this paper, we tackle the challenging MVS task from sparsely
@@ -1196,7 +1197,7 @@
         </div>
         <div id="ConsistentZoomOut" class="pubtxt">
             <h3 class="pubtitle">Consistent ZoomOut: Efficient Spectral Map Synchronization</h3>
-            <p class="pubothers">Ruqi Huang, Jing Ren, Peter Wonka, Maks Ovsjanikov</p>
+            <p class="pubothers">Ruqi Huang<sup>*</sup>, Jing Ren, Peter Wonka, Maks Ovsjanikov</p>
             <p class="pubabstract"><strong>Abstract:</strong>  In this paper, we propose a novel method, which we call CONSISTENT ZOOMOUT, for efficiently refining correspondences among deformable 3D shape collections, while promoting the resulting map consistency. Our formulation is closely related to a recent unidirectional spectral refinement framework, but naturally integrates map consistency constraints into the refinement. Beyond that, we show further that our formulation can be adapted to recover the underlying isometry among near-isometric shape collections with a theoretical guarantee, which is absent in the other spectral map synchronization frameworks. We demonstrate that our method improves the accuracy compared to the competing methods when synchronizing correspondences in both near-isometric and heterogeneous shape collections, but also significantly outperforms the baselines in terms of map consistency.</p>
             <p class="pubothers">Proc. Symposium on Geometry Processing, 2020</p>
             <div class="pubclick">
@@ -1276,7 +1277,7 @@
         </div>
         <div id="GHAFSURTG" class="pubtxt">
             <h3 class="pubtitle">Gromov-Hausdorff Approximation of Filamentary Structures Using Reeb-Type Graphs</h3>
-            <p class="pubothers">Frederic Chazal, Ruqi Huang, Jian Sun</p>
+            <p class="pubothers">Frederic Chazal<sup>*</sup>, Ruqi Huang, Jian Sun</p>
             <p class="pubabstract"><strong>Abstract:</strong>  In many real-world applications data appear to be sampled around 1-dimensional filamentary structures that can be seen as topological metric graphs. In this paper we address the metric reconstruction problem of such filamentary structures from data sampled around them. We prove that they can be approximated, with respect to the Gromov-Hausdorff distance by well-chosen Reeb graphs (and some of their variants) and provide an efficient and easy to implement algorithm to compute such approximations in almost linear time. We illustrate the performances of our algorithm on a few data sets.</p>
             <p class="pubothers">Discrete Computational Geometry, 2015</p>
             <div class="pubclick">
