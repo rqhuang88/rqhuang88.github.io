@@ -341,6 +341,15 @@ if (id === 'DFR') {
         '   doi = {10.1038/s43588-025-00866-x},\n' +
         '   year = {2025},\n' +
         '   }';
+} else if (id === 'DEPAF') {
+    contentParagraph.textContent = '@article{zhang2026depaf,\n' +
+        '   title = {Interference-resilient and generalizable fluorescence microscopy signal detection without interference modeling using DEPAF},\n' +
+        '   author = {Zhang, Fengdi and Huang, Ruqi and Fu, Ying and Xin, Meiqian and Meng, Haoran and Gao, Danheng and Gao, Juntao and Ji, Xiangyang},\n' +
+        '   journal = {Nature Computational Science},\n' +
+        '   year = {2026},\n' +
+        '   doi = {10.1038/s43588-026-01107-5},\n' +
+        '   url = {https://www.nature.com/articles/s43588-026-01107-5}\n' +
+        '   }';
 } else if (id === 'INSPIRE') {
     contentParagraph.textContent = '@article{zhou2026inspire,\n' +
         '   title = {Photonic neuromorphic learning via generalized in situ physical gradient descent},\n' +
